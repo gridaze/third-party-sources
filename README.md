@@ -44,3 +44,11 @@ ambiguous dual-licence) is hosted as a `dep-*` asset in the same release **v1**,
 `VERSIONS.txt` under `sources-deps/` and hashed in `SHA256SUMS`. Permissive libraries
 (BSD/MIT/ISC/zlib/FTL/Apache/public domain) carry no source duty and are listed in
 `VERSIONS.txt` as "not required".
+
+## Qt (MKVToolNix 104.0)
+
+`mkvmerge.exe` in the MKVToolNix 104.0 Windows build statically links Qt 6.12.0 (LGPL-3.0).
+The qtbase module source for the linked parts is hosted in release v1 as
+`dep-qtbase-6.12.0.tar.xz` (sha256 `a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307`,
+51,220,268 B; upstream https://download.qt.io/archive/qt/6.12/6.12.0/). Any other Qt module
+source is available on request at hello@gridaze.com within the same three-year window.
