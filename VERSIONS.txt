@@ -71,3 +71,6 @@ sources-deps | library=openal (OpenAL Soft) | version=1.25.2-48-g7532541 | licen
 #   n13.1.15.0-1-geddcea9 (MIT), VAAPI 2.25.0 (MIT), VPL 2.17 (MIT), cuda / cuvid / nvdec / nvenc /
 #   d3d11va / d3d12va / dxva2 (vendor SDK headers, no bundled code)
 #   transitive, permissive: openssl 3.6.4 (Apache-2.0, inside libssh/srt), libsodium 1.0.22 (ISC, inside libssh)
+#
+# --- Qt (MKVToolNix 104.0 static dependency) ---
+sources-deps | library=qtbase (Qt 6) | version=6.12.0 | licence=LGPL-3.0 | asset=dep-qtbase-6.12.0.tar.xz | upstream=https://download.qt.io/archive/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz | sha256=a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307 | bytes=51220268 | note=Qt 6.12.0 linked statically into the MKVToolNix 104.0 Windows build; source hosted for the LGPL parts. Only qtbase is needed: mkvmerge.exe names no Qt module outside qtbase. sha256 matches Qt's published .sha256 sidecar.
