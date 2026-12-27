@@ -18,3 +18,56 @@ mkvmerge version=104.0 | build=MKVToolNix official portable Windows 64-bit archi
 #   ARCH x86 (generic), runtime cpu detection, static yes, shared no; external libs incl.
 #   libx264, libx265, libaom, libvpx, libopus, libvorbis, libmp3lame, libdav1d, libass, libvidstab, ...
 #   (full list in the README.txt inside the zip; build scripts at github.com/GyanD/codexffmpeg)
+
+# --- sources-deps/ : corresponding source for libraries linked into ffmpeg 9.0.2-essentials_build ---
+# (release v1 assets; flat asset names, this section is the sources-deps/ map)
+# library | version (build README.txt unless noted) | licence | asset | upstream | sha256
+sources-deps | library=avisynth (AviSynthPlus) | version=v3.7.5-383-g5c82777b | licence=GPL-2.0-or-later | asset=dep-avisynthplus-3.7.5-383-g5c82777b.tar.gz | upstream=https://github.com/AviSynth/AviSynthPlus/archive/5c82777b.tar.gz | sha256=fe42c28ec2816b931f5f43a5cf449134619b5ffbf0acda4b6446cf33a3bc916c | bytes=10823115
+sources-deps | library=cairo | version=1.18.5 (git snapshot 7e71c0d18a13, 2026-09-18) | licence=LGPL-2.1 or MPL-1.1 | asset=dep-cairo-1.18.5-git-7e71c0d18a13698673f732a97eee4eaef058fae6.tar.gz | upstream=https://gitlab.freedesktop.org/cairo/cairo/-/archive/7e71c0d18a13698673f732a97eee4eaef058fae6/cairo-7e71c0d18a13698673f732a97eee4eaef058fae6.tar.gz | sha256=1dfb2a9528e81d1397b7cdf65ab5d6e69be6d599328dca6dec4d408ea374780f | bytes=47855495
+sources-deps | library=gmp | version=6.3.0 | licence=LGPL-3.0-or-later (or GPL-2.0-or-later) | asset=dep-gmp-6.3.0.tar.xz | upstream=https://gmplib.org/download/gmp/gmp-6.3.0.tar.xz | sha256=a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898 | bytes=2094196
+sources-deps | library=gnutls | version=3.8.13 | licence=LGPL-2.1-or-later | asset=dep-gnutls-3.8.13.tar.xz | upstream=https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.13.tar.xz | sha256=ffed8ec1bf09c2426d4f14aae377de4753b53e537d685e604e99a8b16ca9c97e | bytes=7275324
+sources-deps | library=libmp3lame (lame) | version=3.100 | licence=LGPL-2.0 | asset=dep-lame-3.100.tar.gz | upstream=https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz | sha256=ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e | bytes=1524133
+sources-deps | library=libfribidi | version=v1.0.16-19-gc928e4c | licence=LGPL-2.1-or-later | asset=dep-libfribidi-1.0.16-19-gc928e4c.tar.gz | upstream=https://github.com/fribidi/fribidi/archive/c928e4c.tar.gz | sha256=9a4bb6ec1a1aff287a6b5e3ff6112cb1fa6c066697674c6b0b8fd5260ee904ba | bytes=2143959
+sources-deps | library=libgme (game-music-emu) | version=0.6.6 | licence=LGPL-2.1-or-later | asset=dep-libgme-0.6.6.tar.gz | upstream=https://github.com/libgme/game-music-emu/archive/refs/tags/0.6.6.tar.gz | sha256=26cc300d0259b694fa228502a51e5cda9c9897d6a82389fb93ce7a261511708d | bytes=359911
+sources-deps | library=libiconv (GNU libiconv) | version=1.19 | licence=LGPL-2.1 | asset=dep-libiconv-1.19.tar.gz | upstream=https://ftp.gnu.org/pub/gnu/libiconv/libiconv-1.19.tar.gz | sha256=88dd96a8c0464eca144fc791ae60cd31cd8ee78321e67397e25fc095c4a19aa6 | bytes=5921103 | note=version not in README table; MSYS2 package current at build date
+sources-deps | library=librubberband | version=v4.0.0 | licence=GPL-2.0-or-later | asset=dep-librubberband-4.0.0.tar.bz2 | upstream=https://breakfastquay.com/files/releases/rubberband-4.0.0.tar.bz2 | sha256=af050313ee63bc18b35b2e064e5dce05b276aaf6d1aa2b8a82ced1fe2f8028e9 | bytes=236705
+sources-deps | library=libsrt | version=v1.5.7-7-gcae8f62 | licence=MPL-2.0 | asset=dep-libsrt-1.5.7-7-gcae8f62.tar.gz | upstream=https://github.com/Haivision/srt/archive/cae8f62.tar.gz | sha256=53bd9d85536fa903a250544df92fbc94529ffa307afcbf8f1636c8decdfabf98 | bytes=1803179
+sources-deps | library=libssh | version=0.12.2 | licence=LGPL-2.1 | asset=dep-libssh-0.12.2.tar.xz | upstream=https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz | sha256=49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f | bytes=759680
+sources-deps | library=libvidstab | version=v1.1.2-214-ge2445c4 | licence=GPL-2.0-or-later | asset=dep-libvidstab-1.1.2-214-ge2445c4.tar.gz | upstream=https://github.com/georgmartius/vid.stab/archive/e2445c4.tar.gz | sha256=39506541c073b2be1e376b59fc90e6a79ba4d16cbf4a4a2a58a6badc3a4ce1c3 | bytes=316810
+sources-deps | library=libx264 | version=v0.165.3223 (0480cb05) | licence=GPL-2.0-or-later | asset=dep-libx264-0.165.3223-g0480cb05.tar.bz2 | upstream=https://code.videolan.org/videolan/x264/-/archive/0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee/x264-0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee.tar.bz2 | sha256=f05c59f2e83d494c36307025dca2d3afc6b4d185f3a3453d06cc4fecd7094057 | bytes=848652
+sources-deps | library=libx265 | version=4.3-45-g116b8757 | licence=GPL-2.0-or-later | asset=dep-libx265-4.3-45-g116b8757.tar.gz | upstream=https://github.com/Multicorewareinc/x265/archive/116b87573ed0cec20b75ccacd5641bf06f6e57bd.tar.gz | sha256=2d53caffd91f6a1409f56ca2268e86484c405feb482cedf02f56dd57d2929bef | bytes=2077215
+sources-deps | library=libxvid (xvidcore) | version=v1.3.7 | licence=GPL-2.0-or-later | asset=dep-libxvid-1.3.7.tar.bz2 | upstream=https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.bz2 | sha256=aeeaae952d4db395249839a3bd03841d6844843f5a4f84c271ff88f7aa1acff7 | bytes=698615
+sources-deps | library=libzimg | version=release-3.0.6-253-g67e0603 | licence=WTFPL v2 / LGPL-2.1 (dual; hosted conservatively) | asset=dep-libzimg-3.0.6-253-g67e0603.tar.gz | upstream=https://github.com/sekrit-twc/zimg/archive/67e0603.tar.gz | sha256=539495d51fcd8c7ef9b89a611454e0c1173d18e8d4e743efdef67c4aa7e40d4f | bytes=294243
+sources-deps | library=libzmq | version=4.3.5 | licence=LGPL-3.0-or-later / MPL-2.0 | asset=dep-libzmq-4.3.5.tar.gz | upstream=https://github.com/zeromq/libzmq/releases/download/v4.3.5/zeromq-4.3.5.tar.gz | sha256=6653ef5910f17954861fe72332e68b03ca6e4d9c7160eb3a8de5a5a913bfab43 | bytes=2530237
+sources-deps | library=nettle | version=4.0 | licence=LGPL-2.1-or-later | asset=dep-nettle-4.0.tar.gz | upstream=https://ftp.gnu.org/gnu/nettle/nettle-4.0.tar.gz | sha256=3addbc00da01846b232fb3bc453538ea5468da43033f21bb345cb1e9073f5094 | bytes=2630735 | note=transitive: linked inside gnutls (string in binary)
+sources-deps | library=openal (OpenAL Soft) | version=1.25.2-48-g7532541 | licence=LGPL-2.0-or-later | asset=dep-openal-soft-1.25.2-48-g7532541.tar.gz | upstream=https://github.com/kcat/openal-soft/archive/7532541.tar.gz | sha256=e6b3c3973a5c21cb71a3ad190d600508e957b5e5096c7d9a263dd0e0a90d9214 | bytes=1609497
+#
+# Components with no source duty (permissive / SDK interface) — listed for the record:
+#   libaom v3.15.0-25-g023743a7d7 (BSD-2-Clause + AOM patent licence)
+#   libass 0.17.5-8-gb2fe9d8 (ISC)
+#   libfontconfig (version not published in the build README; built from upstream master) (MIT-style)
+#   libfreetype VER-2-14-3 (FTL, dual GPL-2.0+)
+#   libgsm 1.0.24 (MIT-style)
+#   libharfbuzz 14.4.0-108-g64e2b532 (MIT)
+#   libopencore-amrnb 0.1.6 (Apache-2.0)
+#   libopencore-amrwb 0.1.6 (Apache-2.0)
+#   libvo-amrwbenc 0.1.3 (Apache-2.0)
+#   libopenjpeg 2.5.4 (BSD-2-Clause)
+#   libopenmpt 0.6.30-3-g6c0a06bc (BSD-3-Clause)
+#   libopus v1.6.1-68-g503d81b1 (BSD-3-Clause)
+#   libspeex Speex-1.2.1-51-g0589522 (BSD-3-Clause)
+#   libtheora v1.2.0 (BSD-3-Clause)
+#   libvmaf v3.2.0-13-gf85a8536 (BSD-2-Clause-Patent)
+#   libvorbis v1.3.7-37-g1b75110b (BSD-3-Clause)
+#   libvpx v1.17.0-57-gd2413e2ca (BSD-3-Clause)
+#   libwebp v1.6.0-249-g1f34635 (BSD-3-Clause)
+#   libxml2 (version not published in the build README) (MIT)
+#   lzma (xz-utils liblzma; version not published in the build README) (public domain)
+#   bzlib (bzip2 1.0.8) (bzip2 licence, BSD-like)
+#   sdl2 release-2.32.0-234-gb90ac9502 (zlib)
+#   zlib (zlib-ng 2.3.90 devel) (zlib)
+#   mediafoundation (Windows OS API, not a redistributed library)
+#   hardware-acceleration interfaces (header/SDK only): amf v1.5.2-2-gc35f613 (MIT), ffnvcodec
+#   n13.1.15.0-1-geddcea9 (MIT), VAAPI 2.25.0 (MIT), VPL 2.17 (MIT), cuda / cuvid / nvdec / nvenc /
+#   d3d11va / d3d12va / dxva2 (vendor SDK headers, no bundled code)
+#   transitive, permissive: openssl 3.6.4 (Apache-2.0, inside libssh/srt), libsodium 1.0.22 (ISC, inside libssh)

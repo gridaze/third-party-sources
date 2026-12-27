@@ -35,3 +35,12 @@ their hashes and upstream URLs are recorded in `VERSIONS.txt`.
 
 For three years from 2026-12-27 we will supply the corresponding source on a physical medium for
 no more than our cost of doing so: hello@gridaze.com.
+
+## Dependency sources (`sources-deps/`)
+
+The gyan.dev ffmpeg 9.0.2 essentials build statically links ~50 libraries. The build's
+`README.txt` lists each; the corresponding source for every copyleft one (GPL / LGPL / MPL /
+ambiguous dual-licence) is hosted as a `dep-*` asset in the same release **v1**, listed in
+`VERSIONS.txt` under `sources-deps/` and hashed in `SHA256SUMS`. Permissive libraries
+(BSD/MIT/ISC/zlib/FTL/Apache/public domain) carry no source duty and are listed in
+`VERSIONS.txt` as "not required".
